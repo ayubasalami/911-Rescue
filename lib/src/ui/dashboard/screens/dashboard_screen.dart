@@ -78,7 +78,7 @@ class DashboardScreen extends ConsumerWidget {
                   ),
                   children: [
                     TextSpan(
-                      text: '911 ',
+                      text: '9ja ',
                       style: TextStyle(color: context.palette.primary),
                     ),
                     TextSpan(
@@ -378,7 +378,7 @@ class _DeleteAccountState extends ConsumerState<_DeleteAccount> {
       builder: (context) => AlertDialog(
         title: const Text('Delete your account?'),
         content: const Text(
-          'This permanently deletes your 911 Rescue account, the facilities '
+          'This permanently deletes your 9ja Rescue account, the facilities '
           'saved to it and your activity history. Facilities saved on this '
           'phone stay on this phone. This can\'t be undone.',
         ),

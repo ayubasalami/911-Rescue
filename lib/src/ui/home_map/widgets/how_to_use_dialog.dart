@@ -54,7 +54,7 @@ class _TutorialPage {
 
 const _pages = [
   _TutorialPage(
-    title: 'Welcome to 911 Rescue',
+    title: 'Welcome to 9ja Rescue',
     intro:
         'Find and reach emergency help across Lagos — hospitals, police, '
         'fire and road safety — in one map.',

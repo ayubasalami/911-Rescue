@@ -22,7 +22,7 @@ void main() {
           appConfigProvider.overrideWithValue(
             const AppConfig(
               environment: AppEnvironment.dev,
-              appDisplayName: '911 Rescue Dev',
+              appDisplayName: '9ja Rescue Dev',
               // Needs a real scheme — Dio's BaseOptions.baseUrl setter
               // validates this eagerly when dioProvider builds, before
               // FacilityService's own test-environment short-circuit
@@ -56,7 +56,7 @@ void main() {
     expect(find.textContaining('Rescue', findRichText: true), findsWidgets);
 
     // Info is the tab the app opens on.
-    expect(find.text('About 911 Rescue'), findsOneWidget);
+    expect(find.text('About 9ja Rescue'), findsOneWidget);
 
     // The emergency button is for SOS only; triage lives in Chat.
     await tester.tap(find.text('🚨'));
@@ -68,7 +68,7 @@ void main() {
 
     await tester.tap(find.text('Chat'));
     await tester.pumpAndSettle();
-    expect(find.text('911 Rescue Triage'), findsOneWidget);
+    expect(find.text('9ja Rescue Triage'), findsOneWidget);
     expect(find.text('Chest pain'), findsOneWidget);
     expect(find.text('Describe your symptoms...'), findsOneWidget);
 

@@ -28,7 +28,7 @@ class InfoTab extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
       children: const [
         Text(
-          'About 911 Rescue',
+          'About 9ja Rescue',
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
         ),
         SizedBox(height: 12),

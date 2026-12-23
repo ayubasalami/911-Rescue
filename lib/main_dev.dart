@@ -5,7 +5,7 @@ void main() async {
   await bootstrap(
     const AppConfig(
       environment: AppEnvironment.dev,
-      appDisplayName: '911 Rescue Dev',
+      appDisplayName: '9ja Rescue Dev',
       apiBaseUrl: 'https://api.911rescueme.com',
       mapboxAccessToken: String.fromEnvironment('MAPBOX_ACCESS_TOKEN'),
       googleServerClientId:

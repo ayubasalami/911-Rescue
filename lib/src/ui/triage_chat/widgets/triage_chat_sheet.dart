@@ -156,7 +156,7 @@ class _TriageChatSheetState extends ConsumerState<TriageChatSheet> {
               const SizedBox(width: 8),
               const Expanded(
                 child: Text(
-                  '911 Rescue Triage',
+                  '9ja Rescue Triage',
                   style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                 ),
               ),

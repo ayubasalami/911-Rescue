@@ -27,7 +27,7 @@ class HomeMapHeader extends StatelessWidget {
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
               children: [
                 TextSpan(
-                  text: '911 ',
+                  text: '9ja ',
                   style: TextStyle(color: context.palette.primary),
                 ),
                 TextSpan(
