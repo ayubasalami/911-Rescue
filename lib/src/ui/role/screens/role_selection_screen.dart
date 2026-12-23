@@ -36,13 +36,10 @@ class RoleSelectionScreen extends ConsumerWidget {
                         fontWeight: FontWeight.w700,
                       ),
                       children: [
+                        // One colour, as in the 9ja Rescue logo: dark on light, light on dark.
                         TextSpan(
-                          text: '9ja ',
-                          style: TextStyle(color: palette.primary),
-                        ),
-                        TextSpan(
-                          text: 'Rescue',
-                          style: TextStyle(color: palette.success),
+                          text: '9ja Rescue',
+                          style: TextStyle(color: palette.textPrimary),
                         ),
                       ],
                     ),
